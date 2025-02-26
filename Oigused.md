@@ -1,6 +1,6 @@
 # Privaatsuspoliitika generaatori raport
 
-🔗 ##[Kood GitHubis](https://github.com/irydmy13/Vigade-otsing-1/blob/master/Oigused.py)
+🔗 ## [Kood GitHubis](https://github.com/irydmy13/Vigade-otsing-1/blob/master/Oigused.py)
 
 ## 1. Eesmärk ja kirjeldus
 
