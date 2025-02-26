@@ -2,7 +2,7 @@
 
 ## 🔗[Kood GitHubis](https://github.com/irydmy13/Vigade-otsing-1/blob/master/Oigused.py)
 
-## 1. Eesmärk ja kirjeldus
+## 1️⃣Eesmärk ja kirjeldus
 
 See projekt on lihtne privaatsuspoliitika generaator, mis võimaldab kasutajal sisestada oma ettevõtte andmed ning genereerib automaatselt privaatsuspoliitika kahes formaadis: **JSON** ja **HTML**. 
 
@@ -15,7 +15,7 @@ See projekt on lihtne privaatsuspoliitika generaator, mis võimaldab kasutajal s
 
 ---
 
-## 2. Kasutamine
+## 2️⃣Kasutamine
 
 ### 2.1. Nõuded
 
@@ -38,7 +38,7 @@ See projekt on lihtne privaatsuspoliitika generaator, mis võimaldab kasutajal s
 
 ---
 
-## 3. Väljundfailid
+## 3️⃣Väljundfailid
 
 ### **privacy_template.json**
 Sisaldab kasutaja sisestatud andmeid järgmises formaadis:
@@ -75,7 +75,7 @@ HTML-fail sisaldab visuaalselt vormindatud privaatsuspoliitikat:
 
 ---
 
-## 4. Projekti eelised
+## 4️⃣Projekti eelised
 
 - **Lihtne ja kiire lahendus** privaatsuspoliitika genereerimiseks.
 - **Automaatne vigade kontroll**, sh e-posti aadressi formaadi kontroll.
@@ -84,7 +84,7 @@ HTML-fail sisaldab visuaalselt vormindatud privaatsuspoliitikat:
 
 ---
 
-## 5. Tulevased täiustused
+## 5️⃣Tulevased täiustused
 
 - **Dünaamilisem HTML-vorming** koos stiilide ja parema kujundusega.
 - **Mitme keele tugi**, et luua privaatsuspoliitika eri keeltega.
@@ -93,6 +93,6 @@ HTML-fail sisaldab visuaalselt vormindatud privaatsuspoliitikat:
 
 ---
 
-## 6. Kokkuvõte
+## 6️⃣Kokkuvõte
 
 See privaatsuspoliitika generaator on kasulik tööriist ettevõtetele ja veebilehtede omanikele, kes vajavad kiiret viisi privaatsuspoliitika loomiseks ja salvestamiseks erinevates formaatides. Tulevikus saab seda täiustada lisavõimalustega, nagu failide automaatne saatmine ja mitmekeelse töötlemise tugi.
